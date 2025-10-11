@@ -8,7 +8,7 @@ class PedidoViewSet(viewsets.ModelViewSet):
     serializer_class = PedidoSerializer
 
     def create(self, request, *args, **kwargs):
-        print("correcion de pedidos")
+        print("correcion de pedidos ")
         serializer = self.get_serializer(data=request.data)
         serializer.is_valid(raise_exception=True)
         self.perform_create(serializer)
