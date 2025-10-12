@@ -9,7 +9,7 @@ Incluye 3 aplicaciones principales:
 
 ---
 
-## 📋 Requisitos
+## Requisitos
 
 * [Python 3.12](https://www.python.org/downloads/release/python-3121/)
 * [PostgreSQL 14+](https://www.postgresql.org/download/windows/)
@@ -24,12 +24,12 @@ psycopg[binary]==3.2.10
 
 ---
 
-## ⚙️ Instalación en Windows
+##  Instalación en Windows
 
 1. Clonar o descargar el proyecto:
 
    ```bash
-   git clone https://github.com/usuario/sistema-pedidos.git
+   git clone https://github.com/Juan-CruzCh/sistema-pedidos.git
    cd sistema-pedidos
    ```
 
@@ -53,7 +53,7 @@ psycopg[binary]==3.2.10
 
 ---
 
-## 🚀 Uso
+##  Uso
 
 1. Aplicar migraciones de la base de datos:
 
@@ -74,11 +74,11 @@ psycopg[binary]==3.2.10
    ```
 
 4. Abrir el navegador en:
-   👉 [http://127.0.0.1:8000](http://127.0.0.1:8000)
+    [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
 ---
 
-## 📂 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 sistema-pedidos/
@@ -88,12 +88,12 @@ sistema-pedidos/
 │── cliente/
 │── producto/
 │── pedido/
-└── sistema_pedidos/
+└── sistema/
 ```
 
 ---
 
-## ✅ Comandos útiles
+##  Comandos útiles
 
 * Crear migraciones:
 
@@ -105,8 +105,4 @@ sistema-pedidos/
   ```bash
   python manage.py migrate
   ```
-* Ejecutar pruebas:
 
-  ```bash
-  python manage.py test
-  ```
